@@ -1,0 +1,21 @@
+# Node/React
+node_modules/
+frontend/build/
+frontend/.env
+
+# Python/Flask
+backend/__pycache__/
+backend/venv/
+backend/.venv/
+backend/instance/
+backend/*.pyc
+
+# VSCode
+.vscode/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Logs and temp
+*.log
